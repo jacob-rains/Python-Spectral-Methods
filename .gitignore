@@ -1,0 +1,9 @@
+# Compiled python files
+*.[Pp][Yy][Cc]
+*.[Pp][Yy][Dd]
+
+# Directories
+__pycache__/
+.pytest_cache/
+.vscode/
+.mypy_cache/
